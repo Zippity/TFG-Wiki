@@ -1,7 +1,7 @@
----
+<!-- ---
 title: Improving Performance via the JVM
 order: 3
----
+--- -->
 <style scoped>
 /* center figures */
 figure {
